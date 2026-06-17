@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#E6E6FA,#C8A2C8);
+    min-height:100vh;
+    padding:20px;
+}
+
+h2{
+    text-align:center;
+    color:#5D3A6A;
+    margin-bottom:20px;
+}
+
+a{
+    text-decoration:none;
+    color:#8A5FA2;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+a:hover{
+    color:#6A3D7A;
+}
+
+.post{
+    background:white;
+    width:90%;
+    max-width:650px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.post:hover{
+    transform:translateY(-3px);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #D8BFD8;
+    border-radius:8px;
+    margin-top:5px;
+    outline:none;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#B57EDC;
+    box-shadow:0 0 8px rgba(181,126,220,0.4);
+}
+
+button{
+    background:linear-gradient(45deg,#B57EDC,#D8BFD8);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:linear-gradient(45deg,#9B59B6,#C39BD3);
+}
+
+small{
+    color:#7D6B91;
+}
+
+hr{
+    margin:20px 0;
+    border:none;
+    height:1px;
+    background:#D8BFD8;
+}
+
+.navbar{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.navbar a{
+    margin:0 15px;
+}
+
+.comment{
+    background:#F3E8FF;
+    padding:10px;
+    border-radius:8px;
+    margin-top:8px;
+}
+
+.profile-card{
+    background:white;
+    max-width:500px;
+    margin:auto;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.profile-card h3{
+    color:#8A5FA2;
+    margin-bottom:10px;
+}
+
+.success{
+    color:#4CAF50;
+    font-weight:bold;
+    text-align:center;
+}
+
+.error{
+    color:#E74C3C;
+    font-weight:bold;
+    text-align:center;
+}
